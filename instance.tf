@@ -87,7 +87,6 @@ resource "aws_instance" "web" {
 
     {
       Terra1 = "t2.micro",
-      Terra2 = "t3.micro",
     }
 
   )
